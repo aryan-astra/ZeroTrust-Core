@@ -6,6 +6,8 @@
   </p>
 </p>
 
+**Archived.** This hackathon prototype is no longer maintained. Use it only in an isolated demo environment.
+
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.13-blue?style=flat-square" alt="Python 3.13" />
   <img src="https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square" alt="FastAPI" />
